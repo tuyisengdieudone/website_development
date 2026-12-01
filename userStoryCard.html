@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>User Story Cards</title>
+<style>
+  body { font-family: Arial, sans-serif; background: #f2f2f2; margin: 0; padding: 24px; }
+  h1 { text-align: center; }
+  .board { display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; }
+  .card { background: #f8b8; width: 300px; padding: 16px; border-radius: 8px;
+          box-shadow: 3px 3px 8px rgba(0,0,0,.25); position: relative; }
+  .rank { position: absolute; top: -12px; right: -12px; background: #d9363e; color: #fff;
+          width: 36px; height: 36px; border-radius: 50%; display: flex;
+          align-items: center; justify-content: center; font-weight: bold; }
+  .role { font-size: 12px; text-transform: uppercase; letter-spacing: 1px; color: #555; }
+  .story { font-size: 16px; line-height: 1.4; margin: 10px 0 14px; }
+  .story b { color: #1a4fa0; }
+  .invest { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; font-size: 13px;
+            border-top: 1px solid #c9bf6a; padding-top: 10px; }
+  .pass::before { content: "✔ "; color: green; }
+  .warn::before { content: "⚠ "; color: #c77700; }
+</style>
+</head>
+<body>
+<h1>School Library App – User Stories</h1>
+<div class="board">
+
+  <div class="card">
+    <div class="rank">1</div>
+    <div class="role">Student</div>
+    <p class="story"><b>As a</b> student, <b>I want</b> to search for a book and reserve it from my phone,
+      <b>so that</b> I don't waste break time walking to the library to find it's already out.</p>
+    <div class="invest">
+      <span class="pass">Independent</span><span class="pass">Negotiable</span>
+      <span class="pass">Valuable</span><span class="pass">Estimable</span>
+      <span class="pass">Small</span><span class="pass">Testable</span>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="rank">2</div>
+    <div class="role">Librarian</div>
+    <p class="story"><b>As a</b> librarian, <b>I want</b> to scan a book's barcode to check it out to a student,
+      <b>so that</b> I don't have to write loans in a paper register.</p>
+    <div class="invest">
+      <span class="pass">Independent</span><span class="pass">Negotiable</span>
+      <span class="pass">Valuable</span><span class="pass">Estimable</span>
+      <span class="pass">Small</span><span class="pass">Testable</span>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="rank">3</div>
+    <div class="role">Teacher</div>
+    <p class="story"><b>As a</b> teacher, <b>I want</b> to reserve a class set of a book for a week,
+      <b>so that</b> my whole class can read it at the same time.</p>
+    <div class="invest">
+      <span class="pass">Independent</span><span class="pass">Negotiable</span>
+      <span class="pass">Valuable</span><span class="warn">Estimable</span>
+      <span class="warn">Small</span><span class="pass">Testable</span>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,84 @@
+<html>
+<head>
+<title>FORM.</title></head>
+<body>
+<form action="/submit" method="post">
+<label for="firstname">FIRSTNAME</label>
+<input type="text" id="firstname" name="firstname" required><br><br>
+
+<label for="lastname">LASTNAME:</label>
+<input type="text" id="lastname" name="lastname" required><br><br>
+<label>GENDER</label>
+
+<input type="radio" id ="male" name="gender" value="male" required>
+<label for="male">Male</label>
+
+<input type="radio" id ="female" name="gender" value="female" required>
+<label for="female">Female</label><br><br>
+
+<label for="school_category">SCHOOL CATEGORY:</label>
+<select id="school_category" name="school_category">
+<option value="">--select category--</option>
+<option value="public">Public</option>
+<option value="government_aided">Government_Aided</option>
+<option value="private">Private</option>
+</select><br><br>
+
+<label for="province">PROVINCE:</label>
+<input type="text" id="province" name="province"><br><br>
+
+<label for="district">DISTRICT:</label>
+<option value="">--select District--</option>
+<optgroup label="Kigali City">
+<option value="gasabo">Gasabo</option>
+<option value="kicukiro">Kicukiro</option>
+<option value="nyarugenge">Nyarugenge</option>
+</optgroup>
+
+<optgroup label="Northern Province">
+<option value="burera">Burera</option>
+<option value="gakenke">Gakenke</option>
+<option value="gicumbi">Gicumbi</option>
+<option value="musanze">Musanze</option>
+<option value="rulindo">Rulindo</option>
+</optgroup>
+
+<optgroup label="Southern Provine">
+<option value="burera">Burera</option>
+<option value="huye">Huye</option>
+<option value="kamonyi">Kamonyi</option>
+<option value="muhanga">Muhanga</option>
+<option value="nyamagabe">Nyamagabe</option>
+<option value="nyanza">Nyanza</option>
+<option value="nyaruguru">Nyaruguru</option>
+<option value="ruhango">Ruhango</option>
+</optgroup>
+
+<optgroup label="Eastern Province">
+<option value="bugesera">Bugesera</option>
+<option value="gatsibo">Gatsibo</option>
+<option value="kayonza">Kayonza</option>
+<option value="kirehe">Kirehe</option>
+<option value="ngoma">Ngoma</option>
+<option value="nyagatare">Nyagatare</option>
+<option value="rwamagana">Rwamagana</option>
+</optgroup>
+
+<optgroup label="Western Province">
+<option value="karongi">Karongi</option>
+<option value="ngororero">Ngororero</option>
+<option value="nyabihu">Nyabihu</option>
+<option value="nyamasheke">Nyamasheke</option>
+<option value="rubavu">Rubavu</option>
+<option value="rusizi">Rusizi</option>
+<option value="rutsiro">Rutsiro</option>
+</optgroup>
+
+</select><br><br>
+
+<label for="comment">COMMENT:</label><br><br>
+<textarea id="comment" rows="4"></textarea><br><br>
+<button type="submit">Submit</button>
+</form>
+</body>
+</html>

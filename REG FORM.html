@@ -1,0 +1,88 @@
+<HTML><HEAD><title>FORM</title>
+</HEAD>
+    <body>
+    <form action="/submit" method="POST">
+    <label for="firstname"> FIRST NAME:</label>
+    <input type="TEXT"ID="firstname" name="firstname"required><br><br>
+    <label for ="lastname">LAST NAME:</label>
+    <input type="TEXT" id="last name" name="lastname" required><br><br>
+	
+	<label for ="bday">BIRTH DATE:</label>
+    <input type="date" name="bday" required><br><br>
+    
+	
+    <label> GENDER:</label>
+    <input type="radio" id="male"name="gender"value="male"required>
+    <label for="male">Male</label>
+	
+    <input type="radio" id="female"name="gender"value="female"required>
+    <label for="female">Female</label><br><br>
+	
+    <label for="school-category">SCHOOL-CATEGORY:</label>
+    <SELECT ID="SCHOOL-CATEGORY"NAME="SCHOOL-CATEGORY">
+        <option value="">--select category--</option>
+        <option value="public">PUBLIC</option>
+        <OPTION VALUE="GOVERNMENT-AIDED">GOVERNMENT-AIDED</OPTION>
+        <option value="PRIVATE">PRIVATE</option>
+    </SELECT><BR><br>
+        <label FOR="PROVINCE">PROVINCE:</label>
+        <SELECT ID="PROVINCE"NAME="PROVINCE">
+        <option value="">--select province--</option>
+        <option value="eastern province">Eastern province</option>
+        <OPTION VALUE="western province">WESTERN PROVINCE</OPTION>
+        <option value="southern province">SOUTHERN PROVINCE</option>
+		<option value="nothern province">NORTHERN PROVINCE</option>
+		<option value="kigali city">KIGALI CITY</option></select><BR><br>
+        <label for="DISTRICT">DISTRICT:</label>
+        <select ID="DISTRICT" name="DISTRICT">
+            <option value="">--select DISTRICT--</option>
+            <optgroup label="Kigali city">
+                <option value="GASABO">GASABO</option>
+                <option value="KICUKIRO"> KICUKIRO</option>
+                <option value="NYARUGENGE">NYARUGENGE</option>
+            </optgroup>
+            <optgroup label="NORTHERN PROVINCE">
+                <option value="BURERA">BURERA</option>
+                <option value="GAKENKE">GAKENKE</option>
+                <option value="GICUMBI">GICUMBI</option>
+                <option value="MUSANZE">MUSANZE</option>
+                <option value="RULINDO">RULINDO</option>
+            </optgroup>
+            <optgroup label="SOUTHERN PROVINCE">
+                <option value="GISAGARA">GISAGARA</option>
+                <option value="HUYE">HUYE</option>
+                <option value="KAMONYI">KAMONYI</option>
+                <option value="MUHANGA">MUHANGA</option>
+                <option value="NYAMAGABE">NYAMAGABE</option>
+                <option value="NYANZA">NYANZA</option>
+                <option value="NYARUGURU">NYARUGURU</option>
+                <option value="RUHANGO">RUHANGO</option>
+            </optgroup>    
+            <optgroup label="EASTERN PROVINCE">
+                <option value="BUGESERA">BUGESERA</option>
+                <option value="GATSIBO">GATSIBO</option>
+                <option value="KAYONZA">KAYONZA</option>
+                <option value="KIREHE">KIREHE</option>
+                <option value="NGOMA">NGOMA</option
+                <option value="NYAGATARE">NYAGATARE</option>
+                <option value="RWAMAGANA">RWAMAGANA</option>
+            </optgroup>
+            <optgroup label="WESTERN PROVINCE">
+                <option value="KARONGI">KARONGI</option>
+                <option value="NGORORERO">NGORORERO</option>
+                <option value="NYABIHU">NYABIHU</option>
+                <option value="NYAMASHEKE">NYAMASHEKE</option>
+                <option value="RUBAVU">RUBAVU</option>
+                <option value="RUSIZI">RUSIZI</option>
+                <option value="RUTSIRO">RUTSIRO</option>
+            </optgroup>
+         </select><BR><BR>
+            <label for="COMMENT">COMMENT:</label><BR>
+                <TEXtarea ID ="COMMENT" NAME="COMMENT" ROWS="4"></TEXtarea><BR><BR>
+                    <BUTTON TYPE="submit">SUBMIT</BUTTON>
+                    <BUTTON TYPE="reset">CLEAR</BUTTON>
+                    </form>
+                    </body>
+                    </HTML>
+
+

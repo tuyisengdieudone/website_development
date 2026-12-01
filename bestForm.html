@@ -1,0 +1,118 @@
+<HTML><HEAD><title>FORM</title>
+</HEAD><style>
+    body{
+        margin: 1;
+        font-family: Arial, Helvetica, sans-serif;
+        font-size:x-large;
+        font-style: normal;
+        font-weight: 400;
+        text-align:left;
+        color: rgb(1, 24, 16);
+         box-sizing: border-box;
+        background-color: bisque;
+         display: flex;
+    }
+    button{
+        
+    display: block;
+    margin: 20px auto;
+    background-color: darkblue(6, 6, 19);
+    color: darkblue;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: darkblue;
+}
+input {
+    width: 300px;
+    padding: 14px;
+    margin: 8px 0;
+    border:firebrick;
+    border-bottom: 2px solid #aaa;
+    font-size: 16px;
+    background-color: #f5f5f5;
+}
+
+input:focus {
+    border-bottom: 2px solid blue;
+    outline: none;
+    background-color: white;
+}
+    
+</style>
+    <body>
+    <form action="/submit" method="POST">
+    <label for="firstname"> FIRST NAME:</label>
+    <input type="TEXT"ID="firstname" name="firstname"required><br><br>
+    <label for ="lastname">LAST NAME:</label>
+    <input type="TEXT" id="last name" name="lastname" required><br><br>
+    <label> GENDER:</label>
+    <input type="radio" id="male"name="gender"value="male"required>
+    <label for="male">Male</label><br><br>
+    <input type="radio"ID="FEMALE"NAME="GENDER"value="FEMALE">
+    <label for="female">Female</label><br><br>
+    <label for="school-category">SCHOOL-CATEGORY:</label>
+    <SELECT ID="SCHOOL-CATEGORY"NAME="SCHOOL-CATEGORY">
+        <option value="">--select category--</option>
+        <option value="public">PUBLIC</option>
+        <OPTION VALUE="GOVERNMENT-AIDED">GOVERNMENT-AIDED</OPTION>
+        <option value="PRIVATE">PRIVATE</option>
+    </SELECT><BR><br>
+        <label FOR="PROVINCE">PROVINCE:</label>
+        <input type="TEXT" ID="PROVINCE"NAME="PROVINCE"><BR><br>
+        <label for="DISTRICT">DISTRICT:</label>
+        <select ID="DISTRICT" name="DISTRICT">
+            <option value="">--select DISTRICT--</option>
+            <optgroup label="Kigali city">
+                <option value="GASABO">GASABO</option>
+                <option value="KICUKIRO"> KICUKIRO</option>
+                <option value="NYARUGENGE">NYARUGENGE</option>
+            </optgroup>
+            <optgroup label="NORTHERN PROVINCE">
+                <option value="BURERA">BURERA</option>
+                <option value="GAKENKE">GAKENKE</option>
+                <option value="GICUMBI">GICUMBI</option>
+                <option value="MUSANZE">MUSANZE</option>
+                <option value="RULINDO">RULINDO</option>
+            </optgroup>
+            <optgroup label="SOUTHERN PROVINCE">
+                <option value="GISAGARA">GISAGARA</option>
+                <option value="HUYE">HUYE</option>
+                <option value="KAMONYI">KAMONYI</option>
+                <option value="MUHANGA">MUHANGA</option>
+                <option value="NYAMAGABE">NYAMAGABE</option>
+                <option value="NYANZA">NYANZA</option>
+                <option value="NYARUGURU">NYARUGURU</option>
+                <option value="RUHANGO">RUHANGO</option>
+            </optgroup>    
+            <optgroup label="EASTERN PROVINCE">
+                <option value="BUGESERA">BUGESERA</option>
+                <option value="GATSIBO">GATSIBO</option>
+                <option value="KAYONZA">KAYONZA</option>
+                <option value="KIREHE">KIREHE</option>
+                <option value="NGOMA">NGOMA</option
+                <option value="NYAGATARE">NYAGATARE</option>
+                <option value="RWAMAGANA">RWAMAGANA</option>
+            </optgroup>
+            <optgroup label="WESTERN PROVINCE">
+                <option value="KARONGI">KARONGI</option>
+                <option value="NGORORERO">NGORORERO</option>
+                <option value="NYABIHU">NYABIHU</option>
+                <option value="NYAMASHEKE">NYAMASHEKE</option>
+                <option value="RUBAVU">RUBAVU</option>
+                <option value="RUSIZI">RUSIZI</option>
+                <option value="RUTSIRO">RUTSIRO</option>
+            </optgroup>
+         </select><BR><BR>
+            <label for="COMMENT">COMMENT:</label><BR>
+                <TEXtarea ID ="COMMENT" NAME="COMMENT" ROWS="4"></TEXtarea><BR><BR>
+                    <BUTTON TYPE="submit">SUBMIT</BUTTON>
+                    </form>
+                    </body>
+                    </HTML>
+
+
